@@ -33,5 +33,3 @@ A lightweight collection of deep learning models, training utilities, and evalua
 ## Contributing
 Contributions are welcome. Please open an issue to discuss major changes, and submit pull requests for fixes or enhancements. Follow existing code style and include tests where applicable.
 
-## License
-See the LICENSE file in the repository for license details.
